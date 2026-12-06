@@ -1,3 +1,3 @@
-# testapp-stg
+# testapp
 
-Hello World です
+Hello World
